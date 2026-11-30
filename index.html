@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#263A35">
+  <title>Dentra | Portfolio Demo</title>
+  <link rel="stylesheet" href="assets/css/style.css?v=20261130-6">
+  <link rel="stylesheet" href="assets/css/layout.css?v=20261130-13">
+  <link rel="stylesheet" href="assets/css/service-management.css?v=20261130-1">
+  <link rel="stylesheet" href="assets/css/schedules.css?v=20261130-1">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#dashboard" aria-label="Dentra dashboard">Dentra<span>PORTFOLIO DEMO</span></a>
+      <div class="role-wrap"><label for="roleSelect">DEMO ROLE</label><select id="roleSelect" aria-label="Choose demo role"></select></div>
+      <nav id="navigation" class="navigation"></nav>
+      <div class="side-foot"><span class="demo-dot"></span> Sample data only</div>
+    </aside>
+    <div class="scrim" id="scrim"></div>
+    <main class="main-area">
+      <header class="topbar">
+        <button class="icon-button menu-button" id="menuButton" aria-label="Open navigation" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-glyph" aria-hidden="true"><span></span><span></span><span></span></span></button>
+        <button class="icon-button collapse-button" id="collapseButton" aria-label="Collapse sidebar">‹</button>
+        <div class="crumb"><span>Workspace</span><b>/</b><strong id="pageTitle">Dashboard</strong></div>
+        <div class="top-actions"><span class="demo-badge">DEMO MODE</span><button class="icon-button notification-button" id="notificationButton" aria-label="Notifications">♧<i></i></button><span class="avatar" id="avatar">FD</span></div>
+      </header>
+      <section class="content" id="content" aria-live="polite"></section>
+      <footer>Fictional portfolio demonstration · No live patient or clinic data</footer>
+    </main>
+    <div class="toast" id="toast" role="status" aria-live="polite"><b>Demo Version Only</b><span>This portfolio demo does not save changes.</span><button id="toastClose" aria-label="Close">×</button></div>
+    <div class="notice-panel" id="noticePanel" hidden></div>
+  </div>
+  <script src="assets/js/demo-data.js?v=20261130-11"></script>
+  <script src="assets/js/navigation.js?v=20261130-8"></script>
+  <script src="assets/js/appointments.js?v=20261130-7"></script>
+  <script src="assets/js/queue.js?v=20261130-7"></script>
+  <script src="assets/js/patient-records.js?v=20261130-9"></script>
+  <script src="assets/js/service-catalog.js?v=20261130-4"></script>
+  <script src="assets/js/sweetalert2.local.js?v=20261130-1"></script>
+  <script src="assets/js/service-management.js?v=20261130-1"></script>
+  <script src="assets/js/schedules.js?v=20261130-1"></script>
+  <script src="assets/js/employee-accounts.js?v=20261130-4"></script>
+  <script src="assets/js/branch-management.js?v=20261130-2"></script>
+  <script src="assets/js/reports.js?v=20261130-4"></script>
+  <script src="assets/js/app.js?v=20261130-14"></script>
+</body>
+</html>
