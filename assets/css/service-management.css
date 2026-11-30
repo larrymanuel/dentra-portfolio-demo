@@ -1,0 +1,28 @@
+.service-management-page, .service-management-panel { box-sizing: border-box; width: 100%; max-width: 100%; min-width: 0; }
+.service-management-panel { padding: 20px; }
+.service-management-toolbar { display: flex; justify-content: space-between; align-items: end; gap: 14px; }
+.service-management-toolbar label { display: grid; gap: 6px; width: min(380px, 100%); color: #64736a; font-size: 10px; font-weight: 600; }
+.service-management-toolbar input { box-sizing: border-box; width: 100%; min-width: 0; height: 39px; border: 1px solid #dfe6df; border-radius: 7px; background: #fff; color: #34463d; padding: 0 10px; font: inherit; font-size: 11px; }
+.service-management-toolbar input:focus { outline: 2px solid #c5dccb; border-color: #789482; }
+.service-management-add, .service-management-actions button, .service-management-pagination button { min-height: 32px; border: 1px solid #dce7de; border-radius: 7px; background: #f4f8f3; color: #4f705a; padding: 0 10px; font: inherit; font-size: 10px; font-weight: 600; cursor: pointer; }
+.service-management-add { min-height: 36px; border-color: #526f61; background: #526f61; color: #fff; }
+.service-management-add:hover { background: #405e50; }
+.service-management-actions { display: flex; flex-wrap: wrap; gap: 5px; }
+.service-management-actions button:hover, .service-management-pagination button:hover:not(:disabled) { background: #e9f1e9; }
+.service-management-table { min-width: 880px; }
+.service-management-table th:first-child, .service-management-table td:first-child { width: 46px; text-align: center; }
+.service-management-name { color: #35483d !important; font-weight: 650; }
+.service-management-status { display: inline-flex; align-items: center; gap: 5px; border-radius: 14px; padding: 5px 9px; font-size: 9px; font-weight: 650; }
+.service-management-status:before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: currentColor; }
+.service-management-status.active { background: #edf4ee; color: #55775d; }
+.service-management-status.inactive { background: #f0f1ef; color: #747d77; }
+.service-management-pagination { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-top: 14px; color: #89958e; font-size: 10px; }
+.service-management-pagination > div { display: flex; align-items: center; gap: 10px; }
+.service-management-pagination button:disabled { cursor: default; opacity: .45; }
+.swal2-container { position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; padding: 18px; background: #17271f8c; }
+.swal2-popup { width: min(420px, 100%); box-sizing: border-box; padding: 28px; border-radius: 13px; background: #fff; text-align: center; box-shadow: 0 18px 60px #0c17104d; }
+.swal2-title { margin: 0 0 12px; color: #344b3e; font-size: 20px; }
+.swal2-html-container { margin: 0 0 22px; color: #65776b; font-size: 13px; line-height: 1.55; }
+.swal2-confirm { min-height: 37px; border: 0; border-radius: 7px; background: #557d69; color: #fff; padding: 0 17px; font: inherit; font-size: 12px; font-weight: 650; cursor: pointer; }
+.swal2-confirm:hover { background: #426a56; }
+@media (max-width: 600px) { .service-management-panel { padding: 14px; } .service-management-toolbar { align-items: stretch; flex-direction: column; } .service-management-toolbar label { width: 100%; } .service-management-add { width: 100%; } .service-management-pagination { align-items: flex-start; flex-direction: column; } }
